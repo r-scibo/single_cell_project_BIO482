@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# generated data/outputs (regenerate via convert_data.py + the analysis scripts)
+converted_data/
+Results/
+SavedFigures/
+Tables/
+
+.DS_Store
